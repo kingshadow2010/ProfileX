@@ -1,0 +1,30 @@
+{
+  "schemaVersion": 1,
+  "id": "profilex",
+  "version": "${version}",
+  "name": "ProfileX",
+  "description": "Save, preview, compare, back up, and restore Minecraft configuration profiles safely from Options or Mod Menu.",
+  "authors": [
+    "ProfileX Contributors"
+  ],
+  "license": "MIT",
+  "icon": "assets/profilex/icon.png",
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "com.profilex.mc.ProfileXClientMod"
+    ],
+    "modmenu": [
+      "com.profilex.mc.compat.ProfileXModMenuIntegration"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "minecraft": "1.21",
+    "java": ">=21",
+    "fabric-api": "*"
+  },
+  "suggests": {
+    "modmenu": "*"
+  }
+}

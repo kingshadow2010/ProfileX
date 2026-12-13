@@ -1,0 +1,68 @@
+plugins {
+    id 'fabric-loom'
+}
+
+base {
+    archivesName = "${project.archives_base_name}-fabric-${project.mc_1_21_version}"
+}
+
+java {
+    toolchain {
+        languageVersion = JavaLanguageVersion.of(21)
+    }
+}
+
+sourceSets {
+    main {
+        java.srcDirs += ['../shared-mc/src/main/java']
+        resources.srcDirs += ['../shared-mc/src/main/resources']
+    }
+}
+
+dependencies {
+    minecraft "com.mojang:minecraft:${project.mc_1_21_version}"
+    mappings "net.fabricmc:yarn:${project.yarn_1_21_mappings}:v2"
+    modImplementation "net.fabricmc:fabric-loader:${project.loader_version}"
+    modImplementation "net.fabricmc.fabric-api:fabric-api:${project.fabric_api_1_21_version}"
+    modCompileOnly "com.terraformersmc:modmenu:${project.modmenu_1_21_version}"
+    modLocalRuntime "com.terraformersmc:modmenu:${project.modmenu_1_21_version}"
+
+    implementation project(':core')
+    include project(':core')
+}
+
+loom {
+    runs {
+        client {
+            client()
+            setConfigName("Minecraft 1.21 Client")
+            ideConfigGenerated(true)
+            runDir("run")
+        }
+    }
+}
+
+processResources {
+    inputs.property "version", project.version
+    inputs.property "minecraft_version", project.mc_1_21_version
+    inputs.property "loader_version", project.loader_version
+
+    filesMatching("fabric.mod.json") {
+        expand(
+            "version": project.version,
+            "minecraft_version": project.mc_1_21_version,
+            "loader_version": project.loader_version
+        )
+    }
+}
+
+tasks.withType(JavaCompile).configureEach {
+    options.encoding = 'UTF-8'
+    options.release = 21
+}
+
+jar {
+    from(rootProject.file("LICENSE")) {
+        rename { "${it}_${project.archives_base_name}" }
+    }
+}

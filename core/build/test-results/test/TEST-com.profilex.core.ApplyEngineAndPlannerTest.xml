@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.profilex.core.ApplyEngineAndPlannerTest" tests="5" skipped="0" failures="0" errors="0" timestamp="2026-12-13T06:59:23.694Z" hostname="REALME" time="2.214">
+  <properties/>
+  <testcase name="comparesTwoProfilesByCategory()" classname="com.profilex.core.ApplyEngineAndPlannerTest" time="0.2"/>
+  <testcase name="rollsBackOnFailureAndTracksActiveMatchDrift(Path)" classname="com.profilex.core.ApplyEngineAndPlannerTest" time="1.264"/>
+  <testcase name="selectiveCategoryApplyLeavesOtherCategoriesUnchanged(Path)" classname="com.profilex.core.ApplyEngineAndPlannerTest" time="0.088"/>
+  <testcase name="detectsKeybindConflictsMissingPacksAndUnsupportedSettings()" classname="com.profilex.core.ApplyEngineAndPlannerTest" time="0.152"/>
+  <testcase name="importExportRoundTripAndRejectsPathTraversal(Path)" classname="com.profilex.core.ApplyEngineAndPlannerTest" time="0.408"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

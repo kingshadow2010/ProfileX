@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.profilex.core.ProfileSerializationTest" tests="6" skipped="0" failures="0" errors="0" timestamp="2026-12-13T06:59:26.997Z" hostname="REALME" time="0.283">
+  <properties/>
+  <testcase name="renameDuplicateFavoriteAndDelete(Path)" classname="com.profilex.core.ProfileSerializationTest" time="0.09"/>
+  <testcase name="migratesLegacyV0SchemaAndAliasedIds()" classname="com.profilex.core.ProfileSerializationTest" time="0.003"/>
+  <testcase name="rejectsMalformedJsonAndInvalidValues()" classname="com.profilex.core.ProfileSerializationTest" time="0.049"/>
+  <testcase name="preservesUnknownFieldsAndAdapterPayloadsOnRoundTrip()" classname="com.profilex.core.ProfileSerializationTest" time="0.012"/>
+  <testcase name="createsUniqueIdsAndSupportsDuplicateNames(Path)" classname="com.profilex.core.ProfileSerializationTest" time="0.077"/>
+  <testcase name="rejectsOversizedJsonPayload()" classname="com.profilex.core.ProfileSerializationTest" time="0.022"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

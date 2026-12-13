@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.profilex.core.BackupAndRecoveryTest" tests="3" skipped="0" failures="0" errors="0" timestamp="2026-12-13T06:59:26.244Z" hostname="REALME" time="0.742">
+  <properties/>
+  <testcase name="detectsCorruptedBackupChecksum(Path)" classname="com.profilex.core.BackupAndRecoveryTest" time="0.065"/>
+  <testcase name="createsVerifiesAndProtectsLastBackup(Path)" classname="com.profilex.core.BackupAndRecoveryTest" time="0.218"/>
+  <testcase name="recoversInterruptedFileWritesAndPendingTransaction(Path)" classname="com.profilex.core.BackupAndRecoveryTest" time="0.455"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>
